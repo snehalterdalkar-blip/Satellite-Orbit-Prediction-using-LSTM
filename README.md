@@ -204,4 +204,3 @@ Maulana Azad National Institute of Technology (MANIT), Bhopal
 
 ---
 
-*Developed as a final-year engineering project exploring deep learning applications in satellite navigation and orbit prediction.*
